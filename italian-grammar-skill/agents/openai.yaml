@@ -1,0 +1,4 @@
+interface:
+  display_name: "Italian Grammar Cards"
+  short_description: "Turn Italian texts into evidence-based grammar cards."
+  default_prompt: "Use $italian-grammar-skill to turn this Italian text into CEFR-tagged grammar cards."
